@@ -10,16 +10,16 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.8"
-uvicorn = {extras = ["standard"], version = "^0.24.0"}
+uvicorn = {extras = ["standard"], version = ">=0.32,<0.33"}
 fastapi = {extras = ["standard"], version = "^0.104.1"}
-requests = "^2.31.0"
+requests = ">=2.32.4,<2.33"
 
 [tool.poetry.scripts]
 start = "main:start"
 
 [tool.poetry.group.dev.dependencies]
-black = "^23.11.0"
-isort = "^5.13.0"
+black = ">=24.3,<26"
+isort = "^5.13.2"
 pytest = "^7.4.3"
 
 [build-system]
